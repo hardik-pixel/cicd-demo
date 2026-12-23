@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From commit to Pages</title>
+  <style>
+    body { margin: 0; background: #102c32; color: #fff8e8; font: 1.15rem/1.55 system-ui; }
+    main { width: min(86%, 54rem); margin: 12vh auto; }
+    header, strong { color: #a6efca; font: bold 1rem monospace; letter-spacing: .08em; }
+    h1 { font-size: clamp(3rem, 9vw, 6rem); line-height: 1; letter-spacing: -.055em; }
+    ol { padding: 0; display: grid; grid-template-columns: repeat(auto-fit,minmax(13rem,1fr)); gap: 2rem; }
+    li { list-style: none; border-top: 2px solid #61938b; padding-top: 1rem; }
+    strong { display: block; margin-bottom: .6rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>CI/CD &nbsp; / &nbsp; GITHUB ACTIONS</header>
+    <h1>From commit<br>to Pages.</h1>
+    <ol>
+      <li><strong>01 / TEST</strong>Node checks this page and the build on every push and pull request.</li>
+      <li><strong>02 / BUILD</strong>Actions packages the site as a downloadable artifact.</li>
+      <li><strong>03 / DEPLOY</strong>After a successful push to main, GitHub Pages publishes that artifact.</li>
+    </ol>
+  </main>
+</body>
+</html>
